@@ -20,12 +20,6 @@ void fillMatrix(int** matrix, const int ROWS, const int COLUMNS) {
 	}	
 }
 
-void swap(int& value1, int& value2) {
-	int buffer = value1;
-	value1 = value2;
-	value2 = buffer;
-}
-
 void moveRight(int** matrix, const int ROWS, const int COLUMNS, int x) {
 
 	int* temp_row = new int[COLUMNS];
